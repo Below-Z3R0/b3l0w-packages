@@ -45,15 +45,8 @@ keys/
   b3l0w.asc              clave publica de firma
 ```
 
-## Como se publica
+## Publicar
 
-El CI de cada repo construye el `.pkg.tar.zst` y lo deja en un release.
-La firma **no** se hace en CI: la clave privada nunca sale del equipo
-del mantenedor.
-
-```bash
-# en la maquina del mantenedor
-export GNUPGHOME="$HOME/.gnupg-b3l0w"
-repo-add --sign x86_64/b3l0w.db.tar.gz x86_64/*.pkg.tar.zst
-git add -A && git commit -m "paquetes: <release>" && git push
-```
+Los paquetes se firman en la máquina del mantenedor antes de subirse. El
+procedimiento, las reglas y los errores comunes están en
+[`docs/maintainer.md`](docs/maintainer.md).

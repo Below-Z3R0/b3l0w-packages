@@ -1,0 +1,4 @@
+# El .zst de Zen (148 MB) supera el límite de 100 MB de GitHub para archivos en git.
+# Se sirve como asset del release "blobs" (segundo Server en pacman.conf).
+# El archivo sigue en x86_64/ para que repo-add lo incluya en la DB.
+x86_64/zen-browser-b3l0w-*.pkg.tar.zst

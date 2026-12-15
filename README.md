@@ -10,6 +10,9 @@ vive en [`b3l0w`](https://github.com/Below-Z3R0/b3l0w).
 [b3l0w]
 SigLevel = Required DatabaseOptional
 Server = https://below-z3r0.github.io/b3l0w-packages/$arch
+# Zen (148 MB) supera el límite de 100 MB de GitHub para archivos en git:
+# vive como asset del release "blobs" y se descarga de acá.
+Server = https://github.com/Below-Z3R0/b3l0w-packages/releases/download/blobs
 ```
 
 La clave pública está en [`keys/b3l0w.asc`](keys/b3l0w.asc).
